@@ -1,6 +1,8 @@
-# Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
+# Ex. No. 03   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### NAME : DARSHINI B
+### REG NO : 212224230051
+### DATE: 08/09/2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -41,14 +43,21 @@
 ###   2.	Place your Pen drive in USB.
 ###   3.	Clean the surface bed plate.
 ###   4.	Load filament into the required extruder as per the requirement.
-###   5.	Wait until the nozzle & bed plate comes into the required temperature.
-###   6.	Close the doors of the 3d printer.
-###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
 
-### Name:
-### Register Number:
+
+## Rendered Output
+
+<img width="1018" height="471" alt="Screenshot 2026-09-08 215315" src="https://github.com/user-attachments/assets/da900904-9eb5-4976-8a50-42558570dfcc" />
+
+
+## Fusion 360 
+<img width="1047" height="613" alt="Screenshot 2026-09-08 215230" src="https://github.com/user-attachments/assets/9590b18c-90c9-4339-aac9-f66772a2b6a6" />
+
+
+## Ultimate Cura
+<img width="1045" height="643" alt="Screenshot 2026-09-08 215349" src="https://github.com/user-attachments/assets/ae73f8a9-01e0-45d0-8df6-72888c538264" />
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
